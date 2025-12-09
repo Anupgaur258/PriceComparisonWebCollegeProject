@@ -5,3 +5,13 @@ backend/node_modules/
 frontend/node_modules/
 .env
 
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+# Next.js build
+frontend/.next/
+
+# Env files
+frontend/.env.local
+backend/.env
