@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const compareController = require('../controllers/compareController');
-
+ // all points 
 /**
  * @route GET /api/compare
  * @description Compare product across multiple sites
